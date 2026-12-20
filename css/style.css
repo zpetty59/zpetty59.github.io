@@ -73,3 +73,10 @@ footer{background:var(--ink);color:var(--sky);border-top:0}
 .card .yr{color:var(--slate);font-weight:700}.card:hover{border-color:var(--navy)}
 .sec>h2{border-color:var(--blue)}h1{color:var(--navy)}
 .btn.alt{color:var(--navy)}.btn.alt:hover{background:var(--sky)}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.scard{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px}
+.scard svg{width:34px;height:34px;stroke:var(--slate);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:28px}
+.scard h3{margin:0 0 4px}.scard p{color:var(--muted);font-size:.95rem;margin:0 0 14px}.scard .chips{margin-top:0}
+.scard:nth-child(6n+1) svg{stroke:var(--blue)}.scard:nth-child(6n+2) svg{stroke:var(--slate)}.scard:nth-child(6n+3) svg{stroke:var(--teal)}
+.scard:nth-child(6n+4) svg{stroke:var(--navy)}.scard:nth-child(6n+5) svg{stroke:var(--ink)}.scard:nth-child(6n) svg{stroke:var(--blue)}
