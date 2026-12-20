@@ -87,3 +87,38 @@ const PROJECTS = [
       { heading: "Electronics", text: "Edit: wiring, servo driver boards, networking.", images: [{ src: "images/projects/me102b-1.jpg", caption: "Wiring diagram" }] }
     ] }
 ];
+
+/* Honors: one line each */
+const HONORS = [
+  "Dean's List, College of Letters & Science (Spring 2024)",
+  "Dean's List, College of Engineering (Fall 2024)"
+];
+
+/* Clubs and teams: add a block per activity */
+const ACTIVITIES = [
+  { name: "IEEE Micromouse", text: "Edit: your role, what you built, and any competition result." },
+  { name: "IEEE Hands-On PCB Engineering", text: "Edit: what boards you designed and the tools you used (e.g. Altium, KiCad)." }
+];
+
+/* Coursework: grouped by theme. Mark "(in progress)" or "(planned)" in the title. */
+const COURSES = [
+  { group: "Bioengineering and medical devices", items: [
+    "BIOENG 10 Intro to Biomedicine for Engineers", "BIOENG 11 Engineering Molecules 1",
+    "BIOENG 101 Instrumentation in Biology and Medicine", "BIOENG 104 Biological Transport Phenomena",
+    "BIOENG 105 Engineering Devices 1", "BIOENG 192 Senior Design Projects",
+    "BIOENG 100 Ethics in Science and Engineering (planned)"] },
+  { group: "Electronics and signals", items: [
+    "EECS 16B Intro to Circuits and Devices", "ELENG 105 Microelectronic Devices and Circuits",
+    "ELENG 120 Signals and Systems", "MECENG 100 Electronics for the Internet of Things",
+    "ELENG 66 Signals, Dynamics, and Information (planned)"] },
+  { group: "Robotics and mechatronics", items: [
+    "EECS C106A Introduction to Robotics (in progress)", "MECENG 102B Mechatronics Design",
+    "ENGIN 26 Three-Dimensional Modeling for Design"] },
+  { group: "Computing, math, and ML", items: [
+    "ENGIN 7 Intro to Programming for Scientists and Engineers", "COMPSCI 61B Data Structures",
+    "BIOENG 145 Machine Learning for Computational Biology", "EECS 127 Optimization Models in Engineering (planned)",
+    "MATH 53 Multivariable Calculus", "MATH 54 Linear Algebra and Differential Equations"] },
+  { group: "Natural sciences", items: [
+    "CHEM 1A/1AL General Chemistry and Lab", "CHEM 3A/3AL Organic Chemistry and Lab",
+    "PHYSICS 7A and 7B Physics for Scientists and Engineers"] }
+];
